@@ -13,4 +13,7 @@ REFERENCE:
 
 
 ## Visual Studio Code
-1. Plugins - Maven for java
+1. Plugins - Install "Maven for java"
+2. Repo tool installation guide
+   https://github.com/Adobe-Marketing-Cloud/tools/tree/master/repo
+

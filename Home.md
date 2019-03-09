@@ -10,3 +10,7 @@ REFERENCE:
 
 3. **Code**
     https://github.com/Adobe-Marketing-Cloud/aem-guides-wknd-events/ml
+
+
+## Visual Studio Code
+1. Plugins - Maven for java
